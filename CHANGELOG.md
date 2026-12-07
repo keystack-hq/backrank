@@ -4,6 +4,14 @@ Notable changes to Backrank. The version rules are in [`CONTRIBUTING.md`](CONTRI
 
 ## [Unreleased]
 
+The engine plays as in 1.0.0.
+
+### Changed
+
+- The repository moved to [`keystack-hq/backrank`](https://github.com/keystack-hq/backrank).
+  `Cargo.toml`, the README and the release notes point there. Releases up to v1.0.0 were built
+  under `petergilmour1987/backrank`, so verify their attestations with that `--repo`.
+
 ## [1.0.0] - 2026-11-15
 
 The first stable release. Backrank meets its v1 definition of done: perft-verified move

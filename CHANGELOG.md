@@ -4,6 +4,8 @@ Notable changes to Backrank. The version rules are in [`CONTRIBUTING.md`](CONTRI
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-07
+
 The engine plays as in 1.0.0.
 
 ### Changed

@@ -153,7 +153,7 @@ Stockfish's packaging, from Repology and winget-pkgs, shows the split. Windows a
 
 | Tier | Channel | Install command | How it works | Effort |
 |---|---|---|---|---|
-| **1: first** | Homebrew tap | `brew install petergilmour1987/tap/backrank` | Your own `homebrew-tap` repo; CI writes a formula pointing at the release assets | Low |
+| **1: first** | Homebrew tap | `brew install keystack-hq/tap/backrank` | Your own `homebrew-tap` repo; CI writes a formula pointing at the release assets | Low |
 | | crates.io | `cargo install backrank` (`cargo binstall` for prebuilt) | First publish by hand claims the name, then Trusted Publishing with no stored token | Low |
 | | winget | `winget install Backrank.Backrank` | Built into Windows. Zip with a portable binary, the format Stockfish and ripgrep both use. First PR by hand, then CI uses Microsoft's `wingetcreate`. Reviewed, so not instant | Medium |
 | **2: next** | Scoop | `scoop install backrank/backrank` | Your own bucket repo, one JSON file | Low |
